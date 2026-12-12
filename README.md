@@ -178,8 +178,37 @@ Live demonstration: Add your deployed application URL when available.
 - Task reminders and notifications.
 - Kanban board with drag-and-drop functionality.
 
+- 
+
 ## Author
 
 Developed as a practical full-stack development project using the MERN stack.
 
 **TaskFlow – Organise Better. Work Smarter.**
+
+
+## AI Development Experience – Code0
+
+Used Code0, the Frigga Cloud VS Code extension, to understand and review the TaskFlow application.
+
+### Development Activities
+
+1. **Architecture Analysis:** Analysed the MERN architecture and frontend-backend communication.
+
+2. **Backend Review:** Reviewed REST APIs, CRUD operations, validation and backend security.
+
+3. **Database Review:** Examined MongoDB schema design, Mongoose validation and database connectivity.
+
+4. **Frontend Review:** Analysed React components, state management, Axios integration and responsive design.
+
+5. **Testing Review:** Reviewed API testing scenarios, validation, error handling and data persistence.
+
+### Learning Outcomes
+
+- Improved understanding of full-stack architecture.
+- Identified potential security and performance improvements.
+- Better understanding of API testing and debugging.
+- Independently verified AI-generated recommendations against source code.
+
+Detailed activity documentation: [CODE0_USAGE.md](./CODE0_USAGE.md).
+
